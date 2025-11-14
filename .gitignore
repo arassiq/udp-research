@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Logs and outputs
+logs/
+*.log
+*.csv
+*.json
+!requirements.txt
+!package.json
+
+# Checkpoints and weights
+weights/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Evaluation results
+evaluation_results/
+results/
+outputs/
+
+# Data
+data/
+datasets/
+*.jpg
+*.png
+*.jpeg
+*.gif
+!*.md
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Google Colab
+.drive/
+/content/
+
+# Large files (if needed, uncomment)
+# *.zip
+# *.tar.gz
+# *.tar
+

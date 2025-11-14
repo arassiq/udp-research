@@ -1,0 +1,36 @@
+# Core PyTorch packages
+# For CUDA 12.1, install from: https://download.pytorch.org/whl/cu121
+# For CPU-only, use: pip install torch torchvision torchaudio
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Vision Transformer and model backbones
+timm>=0.9.0
+
+# Computer Vision utilities
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Visualization and progress bars
+matplotlib>=3.7.0
+tqdm>=4.65.0
+
+# Tensor operations (optional, but mentioned in install commands)
+einops>=0.6.0
+
+# Optional: OpenCLIP for additional vision models
+# open-clip-torch>=2.20.0
+
+# YOLOv8 for instance segmentation backbone (optional)
+ultralytics>=8.0.0
+huggingface-hub>=0.17.0
+transformers>=4.38.0
+
+# Standard library packages (no installation needed):
+# - math
+# - random
+# - typing
+# - enum
+# - dataclasses
+
